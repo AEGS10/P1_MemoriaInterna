@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">P1 Memoria Interna</string>
+
+    <string name="hint_contenido">Escribe un mensaje</string>
+
+    <string name="btn_guardar">Guardar archivo</string>
+    <string name="btn_leer">Leer archivo</string>
+    <string name="btn_eliminar">Eliminar archivo</string>
+
+    <string name="msg_guardado">Archivo guardado correctamente</string>
+    <string name="msg_error_guardar">Error al guardar</string>
+    <string name="msg_error_leer">Error al leer</string>
+    <string name="msg_no_archivo">No hay archivo guardado todavía</string>
+    <string name="msg_eliminado">Archivo eliminado correctamente</string>
+    <string name="msg_json_guardado">JSON guardado correctamente</string>
+</resources>

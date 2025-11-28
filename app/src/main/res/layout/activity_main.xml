@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etContenido"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_contenido"
+        android:inputType="textMultiLine"
+        android:minLines="3"/>
+
+    <TextView
+        android:id="@+id/tvResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aquí se mostrará el contenido leído"
+        android:padding="10dp"/>
+
+    <Button
+        android:id="@+id/btnGuardar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_guardar"/>
+
+    <Button
+        android:id="@+id/btnLeer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_leer"/>
+
+    <Button
+        android:id="@+id/btnEliminar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_eliminar"/>
+
+    <Button
+        android:id="@+id/btnLeerJson"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Leer JSON" />
+
+    <Button
+        android:id="@+id/btnLeerLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Leer LOG" />
+
+
+
+</LinearLayout>
